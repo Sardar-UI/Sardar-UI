@@ -1,6 +1,6 @@
 # Hi there, I'm Sardar 👋
 
-A student and **Junior Developer** with a strong interest in **computer science** and **programming**, currently building web applications with Python and have a strong eager to grow in this field, expand my skill set, and continue learning new computer skills.
+**Junior Developer** driven by a strong interest in **computer science**. I build web applications with **Python** and am always looking to learn, improve and take on new challenges.
 
 ## 🚀 Projects
 
