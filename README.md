@@ -21,6 +21,10 @@ A student with knowledge of **programming** and **computer science**, building w
 | JavaScript | Interactive page features |
 | Pytest | Testing Python code |
 
+## 📊 Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sardar-UI&layout=compact&theme=dark)
+
 ## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/sardar-satlikh-mohammadi)
